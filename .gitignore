@@ -1,0 +1,30 @@
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local secrets and environment
+.env
+.env.*
+*.local
+
+# C and C++ build output, for competition code added later
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+
+# Python caches, if the team adds local scripts
+__pycache__/
+*.pyc
+.venv/
+venv/
