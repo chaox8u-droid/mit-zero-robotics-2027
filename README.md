@@ -1,3 +1,5 @@
+📒 Notion 项目页：[https://app.notion.com/p/4306474aafe0814ca259d0cd5243a792](https://app.notion.com/p/4306474aafe0814ca259d0cd5243a792)
+
 # MIT Zero Robotics 2027 团队中心
 
 这是一支参加 **MIT Zero Robotics 2027 高中锦标赛** 的公开团队仓库，用来放赛程、角色分工、学习入口，以及赛季游戏发布后的代码。它不是麻省理工学院或 Zero Robotics 的官方网站。日期和规则以主办方页面为准；下文标为 **TBD** 的内容，官方页面尚未写明。
